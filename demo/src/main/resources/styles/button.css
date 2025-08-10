@@ -1,0 +1,33 @@
+.button {
+    -fx-background-color: linear-gradient(to bottom, #A60202, #8E0101);
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0.3, 0, 2);
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #C60505, #B30404);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 6, 0.4, 0, 3);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #730000, #660000);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 2, 0.3, 0, 1);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.button:focused {
+    -fx-background-color: linear-gradient(to bottom, #A60202, #8E0101);
+    -fx-border-color: white;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+}

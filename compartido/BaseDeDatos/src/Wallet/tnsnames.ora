@@ -1,0 +1,8 @@
+practica1_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-phoenix-1.oraclecloud.com))(connect_data=(service_name=g6b661ba685a054_practica1_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+practica1_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-phoenix-1.oraclecloud.com))(connect_data=(service_name=g6b661ba685a054_practica1_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+practica1_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.us-phoenix-1.oraclecloud.com))(connect_data=(service_name=g6b661ba685a054_practica1_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+
+
